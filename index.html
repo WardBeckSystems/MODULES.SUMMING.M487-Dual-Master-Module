@@ -97,6 +97,47 @@ img.wbs-panel { background:#fff; border:1px solid var(--rule) } .wbs-panel-a:hov
 </tr>
 </tbody>
 </table>
+<!-- rumblings: tools/factory_rumblings.py --><h2 id="rumblings">Rumblings from the factory</h2><p><em>The Beck family answered the archive's questions. <a href="RUMBLINGS.md">RUMBLINGS.md</a> · <a href="https://wardbecksystems.github.io/WBSps.ca/PAGES/Oral-History.html">Oral History</a></em></p><details><summary>About the whole factory (10)</summary><h4>What a channel cost</h4>
+<p><strong>Asked:</strong> Is there an original cost breakdown sheet per module?</p>
+<blockquote>
+<p>No, pretty much everything was custom ordered, but think in 1970|3 dollars: roughly $3000 per channel.</p>
+</blockquote><h4>The EDAC connectors</h4>
+<p><strong>Asked:</strong> The EDAC 56-pin and 38-pin connectors were on the earliest consoles (1973|6). Did WBS work with EDAC on the design?</p>
+<blockquote>
+<p>Often the idea was to take what was readily available from large, consistent manufacturers, then have them customize it for WBS, or we customized it for our needs.</p>
+</blockquote><h4>Hammond transformers</h4>
+<p><strong>Asked:</strong> Who was in charge of the transformer designs at Hammond? Why Hammond? Were the windings like the St. Ives transformers?</p>
+<blockquote>
+<p>Basically Dad was in charge of any and all designs. He oversaw ALL aspects; even when a team of designers had a project he would be there. Hammond are the best in the world; they could and would do anything for us. St. Ives did their thing and we did ours; that's why ours are much bigger. The original St. Ives transformers were military surplus, I believe. What was taken into consideration was the customer's needs: crosstalk, noise, oscillation, size.</p>
+</blockquote><h4>Over-engineered?</h4>
+<p><strong>Asked:</strong> Some call the products over-engineered. Is that why so many broadcasters invested in WBS?</p>
+<blockquote>
+<p>Especially compared to today's products (especially 99% of the 500-series modules). They were an investment and built to last.</p>
+</blockquote><h4>Crosstalk and the main focus</h4>
+<p><strong>Asked:</strong> When designing a module or console, was the main focus crosstalk?</p>
+<blockquote>
+<p>Not really. It was a consideration, but that was solved early on. The main focus was exceeding the customer's requirements, anticipating their real-world needs and future needs, and delivering it when they needed it.</p>
+</blockquote><h4>Faceplates</h4>
+<p><strong>Asked:</strong> Were the faceplates painted, etched and then varnished? What was the varnish?</p>
+<blockquote>
+<p>The early ones were engraved on a lovely old pantograph machine. Later they were silk-screened. The varnish was a clear coat like the one used on automobiles; not certain of the maker, but I believe an epoxy variant.</p>
+</blockquote><h4>Cleaning faders, pots and switches</h4>
+<p><strong>Asked:</strong> What is the best way to clean the switches, faders and pots? Can the pots be opened?</p>
+<blockquote>
+<p>For the faders I used Windex. Cleaning pots and switches is an entire essay. There is never a reason to open a pot. Clarostats cannot be opened, Bourns cannot be opened; the Allen-Bradley ones can be opened and taken apart. If you use any cleaner make certain you remove ALL of it: it can lift the carbon (cermet) from the elements if you are not careful.</p>
+</blockquote><h4>Custom pots</h4>
+<p><strong>Asked:</strong> A lot of custom pots were used; are there any new old stock left?</p>
+<blockquote>
+<p>They were all custom. Clarostat still holds the numbers; they can be purchased.</p>
+</blockquote><h4>Designing the L series</h4>
+<p><strong>Asked:</strong> How much prototyping and design went into the L series modules?</p>
+<blockquote>
+<p>TONNES. It had to meet the customer's specifications and my father's vision at the same time (believe me, that ain't easy!).</p>
+</blockquote><h4>Lamps and capacitors in stock</h4>
+<p><strong>Asked:</strong> The 387 bulbs and 22 µF 25 V capacitors: what was it like keeping that inventory?</p>
+<blockquote>
+<p>About 4 boxes. Whenever a run of Pendar modules with switches was called for, the bulbs were ordered at the same time. I believe WBS was solely responsible for keeping a few companies in business.</p>
+</blockquote></details><!-- /rumblings -->
 <h2>Connections and circuit (ideal SPICE model)</h2>
 <p><em>Inputs, outputs, power and control as its own documents name them (no RTO-144 sheet for it: pin numbers only where the page gives them). Run the generator, turn the gain, watch the VU.</em></p>
 <div class="wbs-conn"><div class="wbs-face"><div class="wbs-live" data-m="M487" data-n="Dual Master Module" data-cat="SUMMING"></div><a class="wbs-panel-a" href="https://wardbecksystems.github.io/WBSps.ca/viewer.html?f=Github.WardBeckSystems/MODULES/SUMMING/MODULES.SUMMING.M487-Dual-Master-Module/MECHANICAL/M487%20-%20front%20panel.svg"><img class="wbs-panel" src="MECHANICAL/M487%20-%20front%20panel.svg" alt="M487 front panel" data-f="Modules/SUMMING/M487/MECHANICAL/M487 - front panel.svg" loading="lazy" onerror="wbsOff(this)"></a></div><div class="wbs-main"><div class="wbs-spice"></div><script type="application/json" class="wbs-spice-data">{"code":"M487","title":"Dual Master Module","rto":{"code":"M487","series":null,"type":"M487 - Dual Master Module","impedance":{},"audio":[{"port":"I1","signal":"Section Inputs","dir":"in","pos":"I1P","neg":"I1N","src_page":10},{"port":"I2","signal":"Fader Insert In Sect","dir":"in","pos":"I2P","neg":"I2N","src_page":10},{"port":"O1","signal":"Out Pu Ts","dir":"out","pos":"O1P","neg":"O1N","src_page":10},{"port":"O2","signal":"Fader Insert Out Sect 2","dir":"out","pos":"O2P","neg":"O2N","src_page":10},{"port":"O3","signal":"Faoer Insert Out Sect","dir":"out","pos":"O3P","neg":"O3N","src_page":10}],"power":[{"rail":"-5V","volts":-5.0,"supply":"-5V","ground":"GND","max_a":null}],"logic":[],"ground":[],"bus_out":[],"bus_in":[],"jumpers":[],"derived":true,"sources":["8392aab00b175d309493db856921c0a0e1a118d0d24800c9622ed2b4bce0cd76","a3be42193f7d25f0d7c6c1adcd9f869bb0dac889260b8da9cb63d86a324872d8"],"note":"Read from the signal names in its own documents; pin numbers where the page gives them. The RTO-144 sheet wins wherever there is one."},"parts":[{"item":"8-109","title":"Booster Amplifier Component Layout","label":"8-109 Booster Amplifier Componen","href":"Register-Sub-assemblies-n-nnn.html#8-109","note":"Sub-assemblies (n-nnn)"},{"item":"8-103","title":"LOAD TRANSFER CONTROL / SCHEMATIC","label":"8-103 LOAD TRANSFER CONTROL / SC","href":"Register-Sub-assemblies-n-nnn.html#8-103","note":"Sub-assemblies (n-nnn)"},{"item":"8-403","title":"SYSTEMI DRNVINKE ENG","label":"8-403 SYSTEMI DRNVINKE ENG","href":"Register-Sub-assemblies-n-nnn.html#8-403","note":"Sub-assemblies (n-nnn)"},{"item":"SA14-001","title":"14-001 / CUE LINE SELECTOR / SCHEMATIC","label":"SA14-001 14-001 / CUE LINE SELECTOR","href":"Register-Circuit-boards-SA14-nnn.html#sa14-001","note":"Circuit boards (SA14-nnn)"},{"item":"SA14-002","title":"14-002 / OUTPUT LINE SELECTOR / SCHEMATIC","label":"SA14-002 14-002 / OUTPUT LINE SELEC","href":"Register-Circuit-boards-SA14-nnn.html#sa14-002","note":"Circuit boards (SA14-nnn)"}],"parents":[{"label":"840300","href":"Job-840300.html","note":"04-003"},{"label":"T1202","href":"#","note":"console / job"},{"label":"M481B","href":"M481B.html","note":"on 22 drawings with it: Cue OSC Re-entry Module"},{"label":"M485B","href":"M485B.html","note":"on 19 drawings with it: SERIES REG BASE"},{"label":"M207","href":"M207.html","note":"on 17 drawings with it: Phantom Power Card"},{"label":"M480C","href":"M480C.html","note":"on 13 drawings with it: Input Module"},{"label":"M482B","href":"M482B.html","note":"on 7 drawings with it: Monitor Module"}]}</script></div></div>

@@ -16,6 +16,8 @@ Ward-Beck Systems M487, 1981|14. Wiki page: [M487 on WBSps.ca](https://wardbecks
 
 **On the WBSps forum (2006|39 - 2014|47):** [8 topics](FORUM.md): what owners and technicians said about it.
 
+**Rumblings from the factory:** [10 answers](RUMBLINGS.md) from the Beck family: how it was made, bought and looked after.
+
 ## Specifications
 
 From the technical data sheet: [1982 - M487 - Dual Master Module.pdf](MANUALS/1982%20-%20M487%20-%20Dual%20Master%20Module.pdf) page 2 (read by OCR; check against the page). As data: [`Specifications.json`](Specifications.json).
